@@ -1,0 +1,5 @@
+GitHub Pages: unggah SEMUA file di folder ini ke root repo (sejajar index.html), jangan dimasukkan ke sub-folder.
+Lalu buka situs dengan Ctrl+F5.
+
+Lokal: jalankan  python -m http.server 8000  di folder ini, buka http://localhost:8000
+(jangan klik dua kali index.html, model 3D akan diblokir browser). Butuh internet untuk CDN GSAP, model-viewer, Google Fonts.
